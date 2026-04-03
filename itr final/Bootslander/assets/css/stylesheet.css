@@ -1,0 +1,128 @@
+h3
+{
+	color:#000066;
+}
+
+
+.footer {
+   position: fixed;
+   right: 0;
+   left:50%;
+   bottom: 0;
+   width: 10%;
+   
+   color: white;
+   text-align: center;
+}
+.input
+{
+background-color:#ffffff;
+border-radius:6px;
+padding:10px;
+border:2px solid #000066;
+margin-bottom:3px;
+}
+.input:hover
+{
+	background-color:lightblue;
+}
+
+
+.openbtn {
+  font-size: 20px;
+  cursor: pointer;
+  background-color:lightblue;
+  color: red;
+  padding: 10px 15px;
+  border: none;
+  position: fixed;
+  right:0;
+}
+
+.openbtn:hover {
+  background-color:grey;
+}
+
+.sidebar1 {
+  height: 100%;
+  width: 200px;
+  position: fixed;
+  z-index: 1;
+  top:74px;
+  left: 0;
+  background-color:#000066;
+  overflow-x: hidden;
+  padding-top: 10px;
+  bottom:0;
+  border-radius:5px;
+
+}
+
+.sidebar1 a {
+  padding: 6px 8px 6px 16px;
+  text-decoration: none;
+  font-size: 20px;
+  color: #1acc8d;
+  display: block;
+}
+
+.sidebar1 a:hover {
+  color: #f1f1f1;
+}
+
+
+
+@media screen and (max-height: 450px) {
+  .sidebar1 {padding-top: 15px;}
+  .sidebar1 a {font-size: 18px;}
+}
+
+.sidepanel  {
+  width: 20%;
+  position: fixed;
+  z-index: 1;
+  height: 400px;
+  top: 0;
+  right: 0;
+  background-color: #ffff99;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+  border-radius:30%;
+  text-align:center;
+}
+
+.sidepanel a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidepanel a:hover {
+  color: #f1f1f1;
+}
+
+.sidepanel .closebtn {
+  position: absolute;
+  top: 0;
+  left: 25px;
+  font-size: 36px;
+}
+
+.openbtn {
+  font-size: 20px;
+  cursor: pointer;
+  background-color:lightblue;
+  color: red;
+  padding: 10px 15px;
+  border: none;
+  position: fixed;
+  right:0;
+}
+
+.openbtn:hover {
+  background-color:grey;
+}

@@ -1,0 +1,275 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+
+.logo1
+{
+float:left;
+}
+
+#navbar {
+  overflow: hidden;
+  background-color: #0394fc;
+  
+}
+
+
+#navbar a1 {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px;
+  text-decoration: none;
+}
+
+.content {
+  padding: 16px;
+}
+
+
+.sticky {
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+
+.sticky + .content {
+  padding-top: 60px;
+}
+
+body {
+   background-color:blue;
+}
+
+
+
+
+.icon
+{
+margin:5px;
+ float: right;
+}
+
+.sidebar1 {
+  height: 100%;
+  width: 200px;
+  position: fixed;
+  z-index: 1;
+  margin-top:70px;
+  left: 0;
+  background-color: #3fcaf0;
+  overflow-x: hidden;
+  padding-top: 10px;
+  border:1px solid white; 
+}
+
+.sidebar1 a {
+  padding: 6px 8px 6px 16px;
+  text-decoration: none;
+  font-size: 20px;
+  color: black;
+  display: block;
+}
+
+.sidebar1 a:hover {
+  color: #f1f1f1;
+}
+
+
+
+@media screen and (max-height: 450px) {
+  .sidebar1 {padding-top: 15px;}
+  .sidebar1 a {font-size: 18px;}
+}
+
+
+
+
+.lab
+{
+overflow: hidden;
+  position: fixed;
+  bottom: 10;
+  width: 5%;
+  border: 1px solid white;
+  box-sizing: border-box;
+  padding:10px;
+  border-radius:5px;
+  background-color:#1fb7ef;
+}
+
+.input
+{
+background-color:#ffffff;
+border-radius:6px;
+padding:10px;
+border:1px solid #1fb7ef;
+
+}
+
+/* */
+.sidepanel  {
+  width: 20%;
+  position: fixed;
+  z-index: 1;
+  height: 400px;
+  top: 0;
+  right: 0;
+  background-color: #bebebe;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+  border-radius:30%;
+  text-align:center;
+}
+
+.sidepanel a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidepanel a:hover {
+  color: #f1f1f1;
+}
+
+.sidepanel .closebtn {
+  position: absolute;
+  top: 0;
+  left: 25px;
+  font-size: 36px;
+}
+
+.openbtn {
+  font-size: 20px;
+  cursor: pointer;
+  background-color:lightblue;
+  color: red;
+  padding: 10px 15px;
+  border: none;
+  position: fixed;
+  right:0;
+}
+
+.openbtn:hover {
+  background-color:grey;
+}
+
+.footer {
+   position: fixed;
+   left: 0;
+   bottom: 0;
+   width: 100%;
+   background-color: white;
+   color: white;
+   text-align: center;
+}
+
+
+
+
+
+</style>
+<link rel="stylesheet" type="text/css" href="css/bootstrap.css"/>
+<link rel="stylesheet" type="text/css" href="css/bootstrap-grid.css"/>
+<link rel="stylesheet" type="text/css" href="css/bootstrap-reboot.css"/>
+<link rel="stylesheet" type="text/css" href="css/bootstrap-utilities.css"/>
+
+<script type="text/javascript" src="js/bootstrap.js"></script>
+<script type="text/javascript" src="js/bootstrap.bundle.js"></script>
+</head>
+<body>
+
+
+
+
+
+
+<div class="sidebar1">
+  <a href="#home"><i class="fa fa-fw fa-home"></i> Home</a>
+  <a href="#services"><i class="fa fa-fw fa-wrench"></i> About-us</a>
+  <a href="#clients"><i class="fa fa-fw fa-user"></i> Contact-us</a>
+  <a href="#contact"><i class="fa fa-fw fa-envelope"></i> Feedback</a>
+</div>
+
+
+
+
+
+
+
+
+
+
+<div id="navbar" style="margin:0 ;">
+<img src="assets\images\logo1.jpg" style="height:70px; border-radius: 60%; margin-left:0px;" alt="Chain App Dev"/> &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp
+   
+   <label style="padding:20px">City:</label>
+<select class="input" name="city" >
+<option value="select">select city</option>
+<option value="solapur">solapur</option>
+</select>&nbsp &nbsp &nbsp &nbsp
+<label style="padding:10px"> State:</label>
+<select class="input" name="city" >
+<option value="select">select state</option>
+<option value="solapur">Maharashtra</option>
+</select>&nbsp &nbsp &nbsp &nbsp
+<label style="padding:10px"> Country:</label>
+<select class="input" name="city" >
+<option value="select">select country</option>
+<option value="solapur">India</option>
+</select>
+  
+ 
+  <span style="font-size:30px;cursor:pointer" onclick="openNav()" class="icon">&#9776;</span>
+  </div>
+  
+ 
+  
+  <script>
+  function openNav() {
+  document.getElementById("mySidenav").style.width = "250px";
+  document.getElementById("main").style.marginLeft = "250px";
+}
+
+function closeNav() {
+  document.getElementById("mySidenav").style.width = "0";
+  document.getElementById("main").style.marginLeft = "0";
+}
+</script>
+
+<br />
+
+<button class="openbtn" onclick="openNav()"><img src="assets\images\emergency.png " style="height:50px;"></button>  
+<div id="mySidepanel" class="sidepanel">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+  <h3> Emergency Contacts</h3>
+  <label>Ambulance:911</label>
+</div>
+<script>
+function openNav() {
+  document.getElementById("mySidepanel").style.width = "250px";
+}
+
+function closeNav() {
+  document.getElementById("mySidepanel").style.width = "0";
+}
+</script>
+<center><h1>Feed</h1></center>
+
+
+
+
+
+<div class="footer">
+<div class="container">
+<center><a href="#"><input type="submit" name="submit-btn" value="+" class="lab" ></a></center>
+</div></div>
+</body>
+</html>
